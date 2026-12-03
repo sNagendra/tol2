@@ -7,7 +7,7 @@ import json
 import os
 
 # Input and output paths
-training_data_dir = '/Users/I036007/files/github_pers/tol2/ollama_training_data'
+training_data_dir = '../ollama_training_data'
 input_file = os.path.join(training_data_dir, 'nifty_train.jsonl')
 output_file = os.path.join(training_data_dir, 'nifty_train.txt')
 
