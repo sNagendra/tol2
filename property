@@ -1,0 +1,17 @@
+#Thu Dec 03 04:27:47 UTC 2026
+access_key=oo4j8po1roqmor5c
+s_key=qjzs3fjk2tra0e5pcdnej19ryx2ymm6s
+access_token=XefzLLQEmPm9uneQ4epiJp2CkK5G7rpu
+access_token_creation_date=03-12-2026
+bias-20261123-0915-bias=bearish
+bias-20261123-0915-response={\n  "datetime"\: "2026-11-23 09\:15\:00+05\:30",\n  "bias"\: "bearish",\n  "confidence"\: "medium",\n  "reason"\: "Strong bearish candle with significant rejection from session highs; Close < Open and price dropped toward CPR Bottom Central after rejecting Top Central. VIX increase supports downside volatility."\n}
+bias-20261130-0915-bias=bullish
+bias-20261130-0915-response={\n  "datetime"\: "2026-11-30T09\:15\:00+05\:30",\n  "bias"\: "bullish",\n  "confidence"\: "high",\n  "reason"\: "Price closed significantly above CPR Top Central and MA200 support. Strong gap-up open and declining VIX indicate sustained bullish momentum with low volatility risk."\n}
+bias-20261120-1515-bias=bullish
+bias-20261120-1515-response={\n  "datetime"\: "2026-11-20T15\:15\:00+05\:30",\n  "bias"\: "bullish",\n  "confidence"\: "high",\n  "reason"\: "Price closed near the high (25800.60) above CPR Top Central (TC\: 25446.05) and MA200 (25327.36), indicating strong upward momentum. Low VIX (17.30) suggests low volatility risk for continuation."\n}
+bias-20261201-0915-bias=bullish
+bias-20261201-0915-response={\n  "datetime"\: "2026-12-01 09\:15\:00+05\:30",\n  "bias"\: "bullish",\n  "confidence"\: "high",\n  "reason"\: "Price closed at 26040.10, significantly above MA200 (25631.16) and CPR Top Center (25933.78). VIX declined to 15.95 indicating reduced volatility risk. Candle formed near highs after opening gap-up."\n}
+bias-20261202-0915-bias=bearish
+bias-20261202-0915-response={\n  "datetime"\: "2026-12-02 09\:15\:00+05\:30",\n  "bias"\: "bearish",\n  "confidence"\: "medium",\n  "reason"\: "Gap down open below previous close; current candle closed significantly below MA200 and CPR Pivot. Low extends well below prior session levels. VIX increased on the move."\n}
+bias-20261203-0915-bias=bullish
+bias-20261203-0915-response={\n  "datetime"\: "2026-12-03 09\:15\:00+05\:30",\n  "bias"\: "bullish",\n  "confidence"\: "medium",\n  "reason"\: "Gap-up open above previous close and MA200, trading above CPR pivot zone. VIX contraction supports trend continuation despite minor intraday pullback."\n}
