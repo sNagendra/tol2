@@ -7,7 +7,7 @@ with open('{train_file}', 'r') as f:
 
 # Convert to plain text format for llama.cpp
 # Format: One training example per line
-with open('nifty_train.txt', 'w') as f:
+with open('ollama_trainging_data/nifty_train.txt', 'w') as f:
     for ex in examples:
         # Combine prompt and completion
         text = ex['prompt'] + ex['response']
