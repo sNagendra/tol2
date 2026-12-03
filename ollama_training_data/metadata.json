@@ -1,0 +1,40 @@
+{
+  "source_files": {
+    "nifty_1m_original": "/Users/I036007/files/github_pers/tol/notebooks/zero/DownloadData/1minute/NIFTYnew",
+    "vix": "/Users/I036007/files/github_pers/tol/notebooks/zero/DownloadData/1minute/INDIAVIXnew"
+  },
+  "interval": "5 minutes (aggregated from 1-minute candles)",
+  "nifty_1m_rows": 997734,
+  "nifty_5m_rows": 199651,
+  "aggregation_ratio": 4.997390446328843,
+  "vix_rows": 116413,
+  "aligned_rows": 116413,
+  "total_examples": 116408,
+  "train_examples": 93126,
+  "val_examples": 23282,
+  "window_size": 5,
+  "train_val_split": 0.8,
+  "nifty_columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume"
+  ],
+  "vix_columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume"
+  ],
+  "nifty_shape": [
+    199651,
+    5
+  ],
+  "vix_shape": [
+    116413,
+    5
+  ],
+  "timestamp": "2026-12-03T12:32:14.379595"
+}
