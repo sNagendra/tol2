@@ -1,3 +1,10 @@
 # runtime log files, including the midnight-rotated copies (e.g. mcx_tracker.log.2026-12-10)
 *.log
 *.log.*
+
+# Kite keys and Telegram token (plain text); never commit
+property
+
+# large training data (exceeds GitHub 50 MB recommendation)
+ollama_training_data/nifty_combined.jsonl
+ollama_training_data/nifty_train.jsonl
