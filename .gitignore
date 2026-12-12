@@ -8,3 +8,6 @@ property
 # large training data (exceeds GitHub 50 MB recommendation)
 ollama_training_data/nifty_combined.jsonl
 ollama_training_data/nifty_train.jsonl
+
+# instrument master dump (~10 MB, regenerated; keep local only)
+instruments.csv
