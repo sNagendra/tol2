@@ -1,0 +1,3 @@
+# runtime log files, including the midnight-rotated copies (e.g. mcx_tracker.log.2026-12-10)
+*.log
+*.log.*
